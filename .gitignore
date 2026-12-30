@@ -1,8 +1,13 @@
 .vscode/*
 !.vscode/extensions.json
 node_modules/
-backend/app/frontend/
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+.venv/
+__pycache__/
+*.py[cod]
+.vercel
+.env*
+.parcel-cache/

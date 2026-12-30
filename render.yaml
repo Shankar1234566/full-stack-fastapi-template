@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: full-stack-fastapi
+    runtime: python
+    buildCommand: uv sync --frozen --no-dev
+    startCommand: cd backend && ../.venv/bin/alembic upgrade head && ../.venv/bin/python app/initial_data.py && ../.venv/bin/fastapi run app/main.py --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/utils/health-check/
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.14.3"
+      - key: FASTAPI_ENV
+        value: production
+      - key: PROJECT_NAME
+        value: "Full Stack FastAPI Project"
+      - key: FRONTEND_HOST
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FIRST_SUPERUSER
+        sync: false
+      - key: FIRST_SUPERUSER_PASSWORD
+        sync: false

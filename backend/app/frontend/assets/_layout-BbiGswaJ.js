@@ -1,0 +1,1 @@
+import{V as e,s as t}from"./index-CZ-Qx48b.js";var n=e();function r(){let{user:e}=t();return n.jsx(`div`,{children:n.jsxs(`div`,{children:[n.jsxs(`h1`,{className:`text-2xl truncate max-w-sm`,children:[`Hi, `,e?.full_name||e?.email,` 👋`]}),n.jsx(`p`,{className:`text-muted-foreground`,children:`Welcome back, nice to see you again!!!`})]})})}export{r as component};
